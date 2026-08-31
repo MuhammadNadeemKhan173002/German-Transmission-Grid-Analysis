@@ -57,7 +57,7 @@ by the companion converter-control project.
 | Generator Q-limits checked *after* the solve, not enforced in NR | keeps 100s of N-1 runs robust | a bus at its Q-limit is flagged, not re-solved as PQ; slightly optimistic voltages |
 | Symmetric study voltage band (0.95–1.05 / 0.90–1.10) | clarity | real EHV bands are asymmetric and route-specific |
 | N-1 = loss of one circuit (not a whole double-circuit tower) | the standard credible single contingency | a tower-collapse contingency (both circuits) is more severe and is noted as an extension |
-| N-1 screen in Stage 5 only tests branches > 62 % loaded | speed (hundreds of nested solves) | a lightly loaded branch that a specific injection could overload is not screened — checked to be non-binding here |
+| N-1 screen in Stage 5 only tests branches > 62 % loaded | speed (hundreds of nested solves) | **a lightly loaded branch with a large PTDF onto it could be overloaded by the injection and is not screened — this was asserted, not verified. See `docs/TECHNICAL_AUDIT.md` § H-1. The hosting numbers may be optimistic.** |
 | Converter fault contribution neglected (Stage 7) | small, controllable, grid-code-dependent | Ik″ is a lower bound w.r.t. converters; conservative for grid-strength screening |
 | PV / wind capacity factors are single representative values | scenario clarity | no time-series / no correlation between weather and load beyond the scenario definition |
 | No on-load tap changers modelled as controls | keeps the load flow deterministic | voltage control by taps (a real lever) is not exercised |

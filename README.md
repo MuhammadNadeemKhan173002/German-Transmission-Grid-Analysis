@@ -76,14 +76,28 @@ renewable deployment
 See `docs/00_project_overview.md` for the full narrative and `results/reports/`
 for the auto-generated per-stage findings.
 
-## Honesty statement
+## Honesty statement — read `docs/TECHNICAL_AUDIT.md` first
 
 This uses a **stylised, reduced-order representative model** of the German grid
-— not the real (non-public) TSO network model. It is calibrated so the national
-totals and the structural **north→south transfer problem** are realistic, and
-the *methods* are exactly those a real study uses. Where the reduced model
-distorts a result (short-circuit levels, Q-V stiffness), it is stated plainly in
-`docs/assumptions_and_limitations.md`.
+— not the real (non-public) TSO network model.
+
+**`docs/TECHNICAL_AUDIT.md`** is a severity-rated review of what in this project
+is sound to learn from and what is not. In short:
+
+* The **workflow and reasoning chain** are correct and worth learning.
+* The network backbone was **over-built until it converged** (some corridors
+  carry 4–7 circuits; real routes are double-circuit) — a **CRITICAL** flaw that
+  makes all *absolute* numbers soft and makes **Stage 6 Q-V and Stage 7 short
+  circuit unreliable even relatively**.
+* The **structural findings** (north corridor-limited, south not; margin falls
+  with northern wind; losses rise with transfer) survive because they don't
+  depend on the numbers.
+* The audit's Priority Fix Order (realistic corridors → DC-OPF re-dispatch →
+  continuation power flow → real machine data) is also the **Master's-thesis
+  upgrade path**.
+
+The `docs/09_findings.md` table "Which reported numbers to trust" tells you,
+per result, whether to believe the magnitude, the direction, or neither.
 
 *Author: Muhammad Nadeem Khan. Educational power-systems study — not a
 certification and not a claim of compliance with any grid code.*
