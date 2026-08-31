@@ -1,0 +1,11 @@
+# scratch / working files only - the results/ tree is a deliverable and is kept
+scratch/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+*.asv
+*.m~
+.DS_Store
+Thumbs.db

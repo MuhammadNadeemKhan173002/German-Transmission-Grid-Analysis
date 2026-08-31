@@ -1,0 +1,5 @@
+contingency,type,element,value,limit,margin
+line:L05,line_overload,L05,125.8127,115.0,10.8127
+line:L11,line_overload,L11,115.998,115.0,0.998
+line:L16,line_overload,L16,121.2777,115.0,6.2777
+line:L29,line_overload,L05,117.4735,115.0,2.4735

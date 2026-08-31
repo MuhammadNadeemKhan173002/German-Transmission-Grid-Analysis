@@ -1,0 +1,5 @@
+scenario,n_contingencies,n_secure,n_violation,n_divergent,max_postN1_loading,median_postN1_loading,min_postN1_voltage
+base,38,38,0,0,93.9546,82.166,0.9881
+high_wind,38,34,4,0,125.8127,107.25675,0.9915
+wind_and_sun,38,38,0,0,110.6413,87.43725,1
+dunkelflaute,38,38,0,0,63.1705,55.49745,0.9901

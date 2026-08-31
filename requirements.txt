@@ -1,0 +1,9 @@
+# Python dependencies for the German Transmission Grid Power-System Analysis
+# tested with Python 3.11
+pandapower>=3.5,<4
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+networkx>=3.2
+numba>=0.59          # optional but ~10x faster power flow
+tabulate>=0.9        # for the markdown report tables

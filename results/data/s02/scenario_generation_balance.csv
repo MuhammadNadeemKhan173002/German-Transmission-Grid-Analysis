@@ -1,0 +1,6 @@
+scenario,label,load_mw,import_mw,loss_mw,loss_pct,gen_gas CCGT_mw,gen_hard coal_mw,gen_lignite_mw,gen_pumped hydro_mw,gen_biomass_mw,gen_sync_cond_mw,res_wind_offshore_mw,res_wind_onshore_mw,res_pv_mw,conv_total_mw,res_total_mw
+base,"Base case - winter evening, moderate wind, no sun",69700.0,4152.6028,2152.6028,3.0884,19100.0,12000.0,13500.0,0.0,6900.0,0.0,5850.0,10350.0,0.0,51500.0,16200.0
+high_wind,"High wind - winter storm, minimal sun",66215.0,4884.4407,2884.4407,4.3562,14200.0,5400.0,10225.0,0.0,6900.0,0.0,8280.0,18860.0,350.0,36725.0,27490.0
+high_sun,"High sun - summer midday, low wind, low load",50184.0,2194.0593,194.0593,0.3867,14200.0,5400.0,8000.0,-3266.0,6000.0,0.0,1800.0,3450.0,12600.0,30334.0,17850.0
+wind_and_sun,High wind AND high sun - spring midday,54366.0,3921.9389,1921.9389,3.5352,5641.0,5400.0,8000.0,-7800.0,6000.0,0.0,7650.0,16100.0,11375.0,17241.0,35125.0
+dunkelflaute,"Dunkelflaute - winter peak, no wind, no sun",71094.0,2681.584,681.584,0.9587,32500.0,12000.0,13500.0,2734.0,6900.0,0.0,540.0,920.0,0.0,67634.0,1460.0

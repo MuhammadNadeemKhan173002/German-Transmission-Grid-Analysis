@@ -1,0 +1,25 @@
+bus,scenario,limited_by,binding_n0,binding_n1
+SH,base,N-1,-,L:L03
+SH,high_sun,N-1,-,L:L03
+NDS_W,base,N-0,line_overload@L05,-
+NDS_W,high_sun,N-1,-,L:L05
+MV,base,N-1,-,L:L16
+MV,high_sun,N-1,-,L:L16
+BB_N,base,N-0,line_overload@L11,-
+BB_N,high_sun,N-1,-,L:L17
+NDS_O,base,N-0,line_overload@L11,-
+NDS_O,high_sun,N-1,-,L:L04
+BY_N,base,N-1,-,L:L05
+BY_N,high_sun,probe ceiling,-,-
+BY_S,base,N-1,-,L:L05
+BY_S,high_sun,N-1,-,L:L15
+BW_N,base,N-1,-,L:L05
+BW_N,high_sun,probe ceiling,-,-
+RLP_SL,base,N-0,line_overload@L22,-
+RLP_SL,high_sun,N-1,-,L:L08
+HE_RM,base,probe ceiling,-,-
+HE_RM,high_sun,probe ceiling,-,-
+ST,base,N-0,line_overload@L11,-
+ST,high_sun,probe ceiling,-,-
+SN_LAUSITZ,base,N-1,-,L:L21
+SN_LAUSITZ,high_sun,N-1,-,L:L20

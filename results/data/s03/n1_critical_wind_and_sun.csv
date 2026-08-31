@@ -1,0 +1,1 @@
+contingency,kind,element,mode,converged,severity,n_violations,n_undervoltage,n_overvoltage,n_line_overload,n_trafo_overload,max_line_loading,min_vm_pu,max_vm_pu,rank

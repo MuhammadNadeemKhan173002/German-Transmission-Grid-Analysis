@@ -1,0 +1,5 @@
+scenario,n_contingencies,n_secure,n_critical,n_nonconvergent,worst,worst_severity
+base,38,38,0,0,line:L01,0.0
+high_wind,38,34,4,0,line:L05,10.8127
+wind_and_sun,38,38,0,0,line:L01,0.0
+dunkelflaute,38,38,0,0,line:L01,0.0

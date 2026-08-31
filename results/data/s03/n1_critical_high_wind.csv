@@ -1,0 +1,5 @@
+contingency,kind,element,mode,converged,severity,n_violations,n_undervoltage,n_overvoltage,n_line_overload,n_trafo_overload,max_line_loading,min_vm_pu,max_vm_pu,rank
+line:L05,line,L05,circuit,1,10.8127,1,0,0,1,0,125.8127,0.9953,1.03,1
+line:L16,line,L16,circuit,1,6.2777,1,0,0,1,0,121.2777,0.9951,1.03,2
+line:L29,line,L29,circuit,1,2.4735,1,0,0,1,0,117.4735,0.9948,1.03,3
+line:L11,line,L11,circuit,1,0.998,1,0,0,1,0,115.998,0.9951,1.03,4

@@ -1,0 +1,25 @@
+bus,scenario,hosting_mw,binding_n0,binding_n1,limited_by
+SH,base,4640.625,-,L:L03,N-1
+SH,high_sun,10671.875,-,L:L03,N-1
+NDS_W,base,3511.7188,line_overload@L05,-,N-0
+NDS_W,high_sun,9433.5938,-,L:L05,N-1
+MV,base,1660.1562,-,L:L16,N-1
+MV,high_sun,4320.3125,-,L:L16,N-1
+BB_N,base,4417.9688,line_overload@L11,-,N-0
+BB_N,high_sun,11519.5312,-,L:L17,N-1
+NDS_O,base,5003.9062,line_overload@L11,-,N-0
+NDS_O,high_sun,9984.375,-,L:L04,N-1
+BY_N,base,11128.9062,-,L:L05,N-1
+BY_N,high_sun,14000.0,-,-,probe ceiling
+BY_S,base,11269.5312,-,L:L05,N-1
+BY_S,high_sun,13519.5312,-,L:L15,N-1
+BW_N,base,12441.4062,-,L:L05,N-1
+BW_N,high_sun,14000.0,-,-,probe ceiling
+RLP_SL,base,13914.0625,line_overload@L22,-,N-0
+RLP_SL,high_sun,11710.9375,-,L:L08,N-1
+HE_RM,base,14000.0,-,-,probe ceiling
+HE_RM,high_sun,14000.0,-,-,probe ceiling
+ST,base,3886.7188,line_overload@L11,-,N-0
+ST,high_sun,14000.0,-,-,probe ceiling
+SN_LAUSITZ,base,3675.7812,-,L:L21,N-1
+SN_LAUSITZ,high_sun,5992.1875,-,L:L20,N-1

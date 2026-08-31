@@ -1,0 +1,3 @@
+bus,q_absorb_limit_mvar,v_at_absorb_limit_pu,dvdq_pu_per_gvar,reactive_margin_mvar
+BW_S,-4000.0,1.02,0.0,4000.0
+BY_S,-4000.0,1.03,-0.0,4000.0

@@ -1,0 +1,6 @@
+scenario,converged,steady_voltage_ok,vmin_pu,vmax_pu,thermal_n0_ok,max_line_loading,reactive_capability_ok,reactive_exceed_buses
+base,1,1,0.993,1.03,1,82.1,0,HE_RM;TH
+high_wind,1,1,0.995,1.03,0,107.3,0,HE_RM;NDS_O;NDS_W;SH;TH
+high_sun,1,1,1.0,1.033,1,32.8,1,
+wind_and_sun,1,1,1.0,1.032,1,87.4,0,SH
+dunkelflaute,1,1,0.994,1.03,1,55.4,1,

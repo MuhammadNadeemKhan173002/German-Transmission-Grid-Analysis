@@ -1,0 +1,45 @@
+name,bus,p_mw,p_max_mw,kind
+gen_NDS_W_gas CCGT,NDS_W,5000.0,5000.0,gas CCGT
+gen_NRW_RUHR_gas CCGT,NRW_RUHR,3900.0,4000.0,gas CCGT
+gen_NRW_RHLD_gas CCGT,NRW_RHLD,1000.0,2500.0,gas CCGT
+gen_HE_RM_gas CCGT,HE_RM,2200.0,5000.0,gas CCGT
+gen_RLP_SL_gas CCGT,RLP_SL,1400.0,3000.0,gas CCGT
+gen_BB_N_gas CCGT,BB_N,1200.0,3000.0,gas CCGT
+gen_BY_N_gas CCGT,BY_N,1800.0,4000.0,gas CCGT
+gen_BY_S_gas CCGT,BY_S,2600.0,6000.0,gas CCGT
+gen_NRW_RUHR2_hard coal,NRW_RUHR,7000.0,7000.0,hard coal
+gen_NDS_O_hard coal,NDS_O,2500.0,2500.0,hard coal
+gen_RLP_SL2_hard coal,RLP_SL,2500.0,2500.0,hard coal
+gen_ST_lignite,ST,4000.0,4000.0,lignite
+gen_SN_LAUSITZ_lignite,SN_LAUSITZ,5000.0,5000.0,lignite
+gen_NRW_RHLD2_lignite,NRW_RHLD,4500.0,4500.0,lignite
+gen_TH_pumped hydro,TH,0.0,3000.0,pumped hydro
+gen_BW_S_pumped hydro,BW_S,0.0,3000.0,pumped hydro
+gen_BY_S2_pumped hydro,BY_S,0.0,1800.0,pumped hydro
+gen_NDS_W2_biomass,NDS_W,1800.0,1800.0,biomass
+gen_ST2_biomass,ST,1600.0,1600.0,biomass
+gen_BY_N2_biomass,BY_N,1800.0,1800.0,biomass
+gen_NRW_RUHR3_biomass,NRW_RUHR,1700.0,1700.0,biomass
+synccond_BW_N,BW_N,0.0,0.0,sync_cond
+synccond_BER,BER,0.0,0.0,sync_cond
+synccond_N_KUESTE,N_KUESTE,0.0,0.0,sync_cond
+synccond_SH,SH,0.0,0.0,sync_cond
+synccond_MV,MV,0.0,0.0,sync_cond
+synccond_BY_N,BY_N,0.0,0.0,sync_cond
+synccond_ST,ST,0.0,0.0,sync_cond
+synccond_TH,TH,0.0,0.0,sync_cond
+res_N_KUESTE_wind_offshore,N_KUESTE,5850.0,5850.0,wind_offshore
+res_SH_wind_onshore,SH,2025.0,2025.0,wind_onshore
+res_NDS_W_wind_onshore,NDS_W,2700.0,2700.0,wind_onshore
+res_MV_wind_onshore,MV,1575.0,1575.0,wind_onshore
+res_BB_N_wind_onshore,BB_N,1800.0,1800.0,wind_onshore
+res_ST_wind_onshore,ST,1350.0,1350.0,wind_onshore
+res_NDS_O_wind_onshore,NDS_O,900.0,900.0,wind_onshore
+res_HE_RM_pv,HE_RM,0.0,0.0,pv
+res_RLP_SL_pv,RLP_SL,0.0,0.0,pv
+res_BW_N_pv,BW_N,0.0,0.0,pv
+res_BW_S_pv,BW_S,0.0,0.0,pv
+res_BY_N_pv,BY_N,0.0,0.0,pv
+res_BY_S_pv,BY_S,0.0,0.0,pv
+res_ST_pv,ST,0.0,0.0,pv
+ext_grid,IC_WEST,4152.602780529528,,ext_grid

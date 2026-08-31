@@ -1,0 +1,24 @@
+bus,name,vn_kv,zone,label,kind,vm_pu,va_degree,p_mw,q_mvar,vm_kv
+0,N_KUESTE,380.0,TenneT,North Sea coast / offshore hub,hub,1.01,48.1737,-5850.0,-193.0742,383.8
+1,SH,380.0,TenneT,Schleswig-Holstein,wind,1.0,36.6699,-525.0,161.0141,380.0
+2,NDS_W,380.0,TenneT/Amprion,Lower Saxony West (Emsland),mixed,1.03,22.402,-7000.0,-1331.1243,391.4
+3,NDS_O,380.0,TenneT/50Hertz,Lower Saxony East (Wolmirstedt),transit,1.02,19.2424,-1600.0,-571.4394,387.6
+4,MV,380.0,50Hertz,Mecklenburg-Vorpommern,wind,1.0,26.839,-575.0,121.9283,380.0
+5,BB_N,380.0,50Hertz,Brandenburg North,wind,1.02,14.6022,-1800.0,-639.1907,387.6
+6,BER,380.0,50Hertz,Berlin (load centre),load,1.0,7.8141,3200.0,287.2283,380.0
+7,ST,380.0,50Hertz,Saxony-Anhalt (lignite),mixed,1.01,9.1146,-4950.0,-439.4201,383.8
+8,SN_LAUSITZ,380.0,50Hertz,Saxony / Lausitz (lignite),gen,1.01,6.6811,-2400.0,104.1814,383.8
+9,NRW_RUHR,380.0,Amprion,"NRW Ruhr (load, hard coal)",load,1.03,1.6917,-3100.0,-2165.3704,391.4
+10,NRW_RHLD,380.0,Amprion,"NRW Rhineland (load, lignite)",mixed,1.03,-3.0157,1000.0,-1957.9478,391.4
+11,HE_RM,380.0,Amprion/TenneT,Hesse / Rhein-Main (Frankfurt),load,1.03,-21.5117,3800.0,-2757.831,391.4
+12,TH,380.0,50Hertz/TenneT,"Thuringia (transit, pumped hydro)",transit,1.02,-11.2269,1500.0,-3021.3818,387.6
+13,RLP_SL,380.0,Amprion,Rhineland-Palatinate / Saarland,mixed,1.02,-19.7254,-400.0,-1740.2039,387.6
+14,BW_N,380.0,TransnetBW,Baden-Wuerttemberg N (Stuttgart),load,1.0,-39.8748,6500.0,-421.197,380.0
+15,BW_S,380.0,TransnetBW,Baden-Wuerttemberg S (Black Forest),gen,1.02,-50.2562,3000.0,-452.1715,387.6
+16,BY_N,380.0,TenneT,Bavaria North (Nuremberg),load,1.03,-32.799,900.0,-2303.8099,391.4
+17,BY_S,380.0,TenneT,Bavaria South (Munich),load,1.03,-49.2263,3900.0,-1028.3658,391.4
+18,NRW_220,220.0,Amprion,NRW 220 kV sub-transmission,load,1.0046,-3.9483,1800.0,451.1225,221.0114
+19,BY_220,220.0,TenneT,Bavaria 220 kV sub-transmission,load,1.0268,-52.986,1600.0,-20.7389,225.8985
+20,HE_220,220.0,Amprion,Hesse 220 kV sub-transmission,load,1.0041,-25.1088,1500.0,375.9354,220.8997
+21,BW_220,220.0,TransnetBW,BW 220 kV sub-transmission,load,0.9929,-42.3727,1500.0,-18.4435,218.4487
+22,IC_WEST,380.0,Amprion,Western interconnection (FR/BE/NL tie),hub,1.02,0.0,-4152.6028,1711.3129,387.6

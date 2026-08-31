@@ -1,0 +1,6 @@
+scenario,label,converged,vmin_pu,vmax_pu,vmin_bus,max_line_loading,max_line,max_trafo_loading,total_loss_mw,loss_pct,import_mw,n_violations,n_undervoltage,n_overvoltage,n_line_overload
+base,"Base case - winter evening, moderate wind, no sun",1,0.9929,1.03,BW_220,82.0946,L14,79.4516,2152.6028,3.0884,4152.6028,0,0,0,0
+high_wind,"High wind - winter storm, minimal sun",1,0.9952,1.03,BW_220,107.2538,L05,69.8771,2884.4407,4.3562,4884.4407,2,0,0,2
+high_sun,"High sun - summer midday, low wind, low load",1,1.0,1.0333,SH,32.7819,L17,46.7041,194.0593,0.3867,2194.0593,0,0,0,0
+wind_and_sun,High wind AND high sun - spring midday,1,1.0,1.032,SH,87.3838,L11,56.3377,1921.9389,3.5352,3921.9389,0,0,0,0
+dunkelflaute,"Dunkelflaute - winter peak, no wind, no sun",1,0.9944,1.03,BW_220,55.4145,L22,72.208,681.584,0.9587,2681.584,0,0,0,0
